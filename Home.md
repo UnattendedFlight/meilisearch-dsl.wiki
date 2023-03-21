@@ -1,6 +1,6 @@
-# Welcome to the MeiliSearch Python Library Wiki
+# Welcome to the MeiliSearchDSL Python Library Wiki
 
-This Wiki serves as the documentation hub for the MeiliSearch Python Library. You will find information on how to use the library, its components, and examples to get started. The MeiliSearch Python Library is designed to provide a Pythonic interface to interact with the MeiliSearch server, allowing you to create, manage, and query indexes with ease.
+This Wiki serves as the documentation hub for the MeiliSearchDSL Python Library. You will find information on how to use the library, its components, and examples to get started. The DSL designed to provide a Pythonic interface to interact with the MeiliSearch server, similar to the Django ORM filtering, allowing you to create, manage, and query indexes with ease.
 
 ## Table of Contents
 
