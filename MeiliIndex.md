@@ -57,7 +57,7 @@ print(results)
 
 # Performing a search with filters
 
-filtered_query = Q("price", gt=20)
+filtered_query = Q(price__gt=20)
 results = index.search("Python", q=filtered_query)
 print(results)
 ```
