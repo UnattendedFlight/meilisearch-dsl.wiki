@@ -8,7 +8,7 @@ The MeiliIndex class is a convenient wrapper for interacting with MeiliSearch in
 from meilisearchdsl import MeiliClient
 from meilisearchdsl.index import MeiliIndex
 
-client = Client("http://127.0.0.1:7700", "your_master_key")
+client = MeiliClient("http://127.0.0.1:7700", "your_master_key")
 index = client.get_index("your_index_name")
 # or
 index = MeiliIndex("your_index_name", client)
