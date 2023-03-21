@@ -15,11 +15,11 @@ This Wiki serves as the documentation hub for the MeiliSearchDSL Python Library.
 
 ## Introduction
 
-MeiliSearch is a powerful, fast, open-source, easy-to-use, and deploy search engine. It provides typo-tolerant search with a simple and clean API. The MeiliSearch Python Library is designed to make it easy for Python developers to work with MeiliSearch.
+MeiliSearch is a powerful, fast, open-source, easy-to-use, and deploy search engine. It provides typo-tolerant search with a simple and clean API. The DSL wraps MeiliSearch Python Library, and is designed to make it easy for Python developers to work with MeiliSearch.
 
 ## Getting Started
 
-To get started, follow our step-by-step guide to setting up the MeiliSearch Python Library and creating your first index.
+To get started, follow our step-by-step guide to setting up the MeiliSearchDSL Python Library and creating your first index.
 
 ### Installation
 
