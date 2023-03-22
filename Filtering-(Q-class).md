@@ -14,7 +14,7 @@ Here's an example of how to use the Q class to construct a query:
 
 ```python
 query = Q(category="Programming", price__gt=30)
-query &= ~Q(registered__eq=True) | Q(tags__in=["Python", "Django", "Flask", "Django Flask"])
+query &= ~Q(registered=True) | Q(tags__in=["Python", "Django", "Flask", "Django Flask"])
 query.to_query_string()
 # > '(category = Programming AND price > 30) AND ((registered != True) OR (tags IN [Python,Django,Flask,"Django Flask"]))'
 ```
